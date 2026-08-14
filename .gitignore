@@ -130,3 +130,6 @@ __pycache__/
 *.salive
 # MkDocs build output
 site/
+
+.direnv
+kls_database.db
